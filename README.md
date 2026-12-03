@@ -386,3 +386,12 @@ Daemon + audit + history + undo + janitor + metrics + multi-root all in
 place. End-to-end tick verified against the sandbox fixtures (the agent
 correctly prunes duplicates, adds missing **Why:** / **How to apply:**
 lines, removes dangling MEMORY.md entries). CI is green on every push.
+
+## Star History
+
+<a href="https://github.com/opencue/claude-memory-manager-daemon/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/claude-memory-manager-daemon&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/claude-memory-manager-daemon" src="https://api.star-history.com/svg?repos=opencue/claude-memory-manager-daemon&amp;type=Date">
+  </picture>
+</a>
