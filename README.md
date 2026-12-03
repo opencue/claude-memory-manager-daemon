@@ -389,7 +389,7 @@ lines, removes dangling MEMORY.md entries). CI is green on every push.
 
 ## Star History
 
-<a href="https://github.com/opencue/claude-memory-manager-daemon/stargazers">
+<a href="https://www.star-history.com/?repos=opencue%2Fclaude-memory-manager-daemon&amp;type=date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/claude-memory-manager-daemon&amp;type=Date&amp;theme=dark">
     <img alt="GitHub Star History for opencue/claude-memory-manager-daemon" src="https://api.star-history.com/svg?repos=opencue/claude-memory-manager-daemon&amp;type=Date">
